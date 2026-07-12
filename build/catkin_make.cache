@@ -1,0 +1,2 @@
+ai_pkg:love_pkg
+-DCATKIN_DEVEL_PREFIX=/home/zdx/zdx_ws/devel -DCMAKE_INSTALL_PREFIX=/home/zdx/zdx_ws/install -G Unix Makefiles

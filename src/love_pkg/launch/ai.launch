@@ -1,0 +1,14 @@
+<launch>
+
+<node pkg ="love_pkg" type="huang_node" name="huang_node"/>
+
+<node pkg ="love_pkg" type="zeng_node" name="zeng_node" launch-prefix="gnome-terminal -e"/>
+
+
+<node pkg ="ai_pkg" type="ai_node" name="ai_node" output="screen"/>
+
+
+
+
+
+</launch>
